@@ -228,6 +228,11 @@
             android:windowSoftInputMode="adjustNothing" />
 
         <activity
+            android:name=".examples.kotlin.MultiSelectionIssueExampleActivity"
+            android:label="@string/annotationOverlayVisibilityExampleTitle"
+            android:windowSoftInputMode="adjustNothing" />
+
+        <activity
             android:name=".examples.kotlin.AnnotationFlagsActivity"
             android:label="@string/annotationFlagsExampleTitle"
             android:windowSoftInputMode="adjustNothing" />

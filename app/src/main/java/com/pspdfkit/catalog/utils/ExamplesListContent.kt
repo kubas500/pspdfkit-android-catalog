@@ -114,6 +114,7 @@ import com.pspdfkit.catalog.examples.kotlin.PdfUiFragmentExample
 import com.pspdfkit.catalog.examples.kotlin.PersistentAnnotationSidebarExample
 import com.pspdfkit.catalog.examples.kotlin.PersistentTabsExample
 import com.pspdfkit.catalog.examples.kotlin.PlaygroundExample
+import com.pspdfkit.catalog.examples.kotlin.MultiSelectionIssueExample
 import com.pspdfkit.catalog.examples.kotlin.PopupToolbarCustomItemsExample
 import com.pspdfkit.catalog.examples.kotlin.ProgressProviderExample
 import com.pspdfkit.catalog.examples.kotlin.ReaderViewExample
@@ -136,6 +137,11 @@ import com.pspdfkit.catalog.examples.kotlin.composeviewer.ComposePdfViewerExampl
 import com.pspdfkit.catalog.examples.kotlin.instant.InstantExample
 
 fun getSectionsWithExamples(context: Context) = listOf(
+    SdkExample.Section(
+        context.getString(R.string.example_section_issues),
+        R.drawable.ic_basic,
+        MultiSelectionIssueExample(context),
+    ),
     // Entry points for the SDK — "I want to show a PDF."
     SdkExample.Section(
         context.getString(R.string.example_section_getting_started),
